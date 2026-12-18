@@ -1,7 +1,7 @@
 // Firebase-Verbindung. Diese Werte sind nicht geheim – geschützt wird alles durch das Passwort.
 // Ersetze "firebase: null" durch den firebaseConfig-Block aus der Firebase-Konsole.
 window.MITTENDRIN_CONFIG = {
-  loginEmail: "team@mittendrin-verteilung.de",
+  loginEmail: "team@mittendrin.de",
   firebase: {
     apiKey: "AIzaSyA009jimwifQNzWyMdl_krWs9hbjpIp_Fo",
     authDomain: "mittendrin-karte.firebaseapp.com",
